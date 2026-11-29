@@ -1,0 +1,178 @@
+/* Basic Settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #263238;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #123b63;
+    color: white;
+
+    padding: 15px 40px;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #dceeff;
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #123b63;
+}
+
+.hero button {
+    background-color: #087f5b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Products */
+.products {
+    padding: 40px;
+    text-align: center;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background-color: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.product-card h3 {
+    color: #176b87;
+}
+
+/* About */
+.about {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #123b63;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* Responsive Design */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    .header {
+        padding: 15px 20px;
+    }
+
+    .product-container {
+        justify-content: center;
+    }
+
+    .product-card {
+        width: 45%;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    body {
+        padding: 0;
+    }
+
+    /* Header */
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 45px 15px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    /* Products */
+    .products {
+        padding: 25px 15px;
+    }
+
+    .product-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* About */
+    .about {
+        padding: 30px 15px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 25px 15px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+}
